@@ -1,0 +1,25 @@
+export const profile = {
+  fullName: "Dhaval Degama",
+  shortName: "Dhaval",
+  duty: "Full Stack Digital Creator • Web Developer • SEO & Growth Specialist",
+  experienceYears: "2+",
+  phone: "+91 63534 38364",
+  email: "degamabhaval77@gmail.com",
+  location: "India",
+  availability: "Available for Remote Work",
+  avatarImage: "/assets/images/avatar/dhaval-portrait.jpg",
+  workspaceImage: "/assets/images/avatar/dhaval-workspace.jpg",
+  resumeCardImage: "/assets/images/avatar/dhaval-resume-card.jpg",
+  heroTitle: "I Build Digital Experiences That Look Different, Work Better & Grow.",
+  heroSubtitle: "Web Development • AI • 3D • SEO • Social Media • Design • Content • Growth",
+  professionalIdentity: "Creative Thinker × Developer × Growth Specialist",
+  introBio: "I combine technology, creativity and AI to build high-quality digital experiences that are visually distinctive, functional and growth focused.",
+  shortBio: "Dhaval Degama is a multidisciplinary digital professional with 2+ years of hands-on experience across web development, AI-powered creation, SEO, social media, content, graphic design, video production and lead generation. With a strong focus on creative visual experiences and modern AI-driven workflows, he builds digital solutions that combine technology, design and growth.",
+  motto: ["Build it.", "Design it.", "Optimize it.", "Market it.", "Grow it."],
+  rotatingNames: ["Dhaval Degama", "Full Stack Creator", "Web & AI Developer", "SEO Growth Specialist"],
+  socials: [
+    { icon: "icon-linkin", href: "mailto:degamabhaval77@gmail.com", label: "Email" },
+    { icon: "icon-x", href: "tel:+916353438364", label: "Phone" },
+  ],
+} as const;
+

@@ -1,0 +1,48 @@
+@use "../../public/assets/fonts/fonts.css";
+@use "../../public/assets/fonts/inter/inter.css";
+@use "../../public/assets/icon/icomoon/style.css";
+@use "../../public/assets/css/bootstrap.min.css";
+@use "../../public/assets/css/swiper-bundle.min.css";
+@use "../../public/assets/css/animate.css";
+@use "../../public/assets/css/odometer.min.css";
+@use "../../public/assets/css/styles.css";
+@use "../../public/assets/scss/app.scss";
+
+/* Dhaval Degama Studio Glow Theme Enhancements */
+:root {
+  --dd-orange-glow: #ff7700;
+  --dd-amber-glow: #ffb700;
+  --dd-cyan-glow: #00d2ff;
+}
+
+body.dark-v1, body.counter-scroll {
+  background-color: #0b0d12 !important;
+}
+
+.sidebar-user {
+  box-shadow: 0 0 35px rgba(255, 119, 0, 0.12);
+}
+
+.intro-title .is-bg, .intro-title .type-2 {
+  background: linear-gradient(135deg, #ff9000 0%, #ff5500 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.tf-btn-action, .tf-btn {
+  border-color: rgba(255, 119, 0, 0.3) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.tf-btn-action:hover, .tf-btn:hover {
+  box-shadow: 0 0 20px rgba(255, 119, 0, 0.4) !important;
+}
+
+.workspace-card:hover {
+  box-shadow: 0 0 30px rgba(255, 150, 0, 0.25) !important;
+}
+
+.service-accordion_item:hover {
+  border-color: rgba(255, 119, 0, 0.25) !important;
+}
+
