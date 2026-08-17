@@ -70,55 +70,23 @@ body.dark-v1, body.counter-scroll, body {
   }
 }
 
-/* Sidebar Card - Top Photo Header + Dark Info Card (Matching Screenshot 2 EXACTLY) */
-.sidebar-user {
-  background: rgba(14, 18, 26, 0.95) !important;
-  backdrop-filter: blur(20px) !important;
-  border: 1px solid rgba(0, 222, 81, 0.22) !important;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 35px rgba(0, 222, 81, 0.15) !important;
-  border-radius: 24px !important;
-  position: relative !important;
-  overflow: hidden !important;
-}
-
-.sidebar-user .wrap {
-  display: flex !important;
-  flex-direction: column !important;
-}
-
-.sidebar-user .user-image {
-  position: relative !important;
-  width: 100% !important;
-  height: 290px !important;
-  border-radius: 24px 24px 0 0 !important;
-  overflow: hidden !important;
-}
-
-.sidebar-user .user-image .image {
-  width: 100% !important;
-  height: 100% !important;
-}
-
+/* Sidebar Card - Original Template Full-Height Card with Dark Gradient */
+.dark-mode .sidebar-user .user-image img,
 .sidebar-user .user-image img {
+  filter: none !important;
   object-fit: cover !important;
   object-position: top center !important;
-  width: 100% !important;
-  height: 100% !important;
 }
 
-.sidebar-user .user-info {
-  position: relative !important;
-  padding: 24px !important;
-  background: linear-gradient(180deg, rgba(14, 18, 26, 0.98) 0%, rgba(8, 10, 15, 1) 100%) !important;
-  border-radius: 0 0 24px 24px !important;
-  width: 100% !important;
-  z-index: 3 !important;
-}
-
-.sidebar-user .user-info .greeting {
-  font-size: 1.2rem !important;
-  font-weight: 700 !important;
+.sidebar-user .user-info .greeting,
+.dark-mode .sidebar-user .user-info .greeting {
   color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+.sidebar-user .user-info .introduce,
+.dark-mode .sidebar-user .user-info .introduce {
+  color: rgba(255, 255, 255, 0.75) !important;
 }
 
 /* Footer High-Contrast Fix (Ensures 100% Visibility) */
