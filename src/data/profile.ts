@@ -8,7 +8,7 @@ export const profile = {
   location: "India",
   availability: "Available for Remote Work",
   avatarImage: "/assets/PP.png",
-  workspaceImage: "/assets/PP.png",
+  workspaceImage: "/assets/images/avatar/dhaval-desktop-workspace.jpg",
   resumeCardImage: "/assets/PP.png",
   heroTitle: "I Build Digital Experiences That Look Different, Work Better & Grow",
   heroSubtitle: "Full Stack Digital Creator • Web Developer • SEO & Growth Specialist",

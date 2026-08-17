@@ -41,7 +41,7 @@ export function About() {
         <img
           src={profile.workspaceImage}
           alt="Dhaval Degama Studio Setup"
-          style={{ width: "100%", maxHeight: "360px", objectFit: "cover", display: "block" }}
+          style={{ width: "100%", height: "auto", borderRadius: "16px", display: "block" }}
         />
         <div
           className="p-3 position-absolute bottom-0 start-0 end-0"
