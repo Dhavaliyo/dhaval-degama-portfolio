@@ -51,7 +51,9 @@ export function About() {
           }}
         >
           <span className="badge bg-warning text-dark fw-bold mb-1">FOCUS • BUILD • GROW • REPEAT</span>
-          <p className="mb-0 text-white-56 text-caption">Dhaval Degama Studio Setup & Creative Workspace</p>
+          <p className="mb-0 text-white fw-medium text-caption" style={{ opacity: 0.9 }}>
+            Dhaval Degama Studio Setup & Creative Workspace
+          </p>
         </div>
       </div>
 
@@ -64,8 +66,12 @@ export function About() {
 
         <div className="d-flex flex-wrap gap-2 align-items-center mt-2">
           {workflowSteps.map((step, idx) => (
-            <span key={step} className="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-20 py-2 px-3 rounded-pill text-body-3">
-              {step} {idx < workflowSteps.length - 1 ? "→" : ""}
+            <span
+              key={step}
+              className="workflow-pill d-inline-flex align-items-center gap-1 py-2 px-3 rounded-pill text-body-3 fw-medium"
+            >
+              <span>{step}</span>
+              {idx < workflowSteps.length - 1 && <span className="ms-1 text-warning">→</span>}
             </span>
           ))}
         </div>
