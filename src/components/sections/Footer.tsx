@@ -1,5 +1,4 @@
 import { ImageSwitch } from "@/components/ImageSwitch";
-import { profile } from "@/data/profile";
 
 export function Footer() {
   return (
@@ -13,13 +12,12 @@ export function Footer() {
         <p className="quote-author font-3 text-black-56 h6 text-end">— Dhaval Degama</p>
       </div>
       <div className="br-line" />
-
-      <div className="row my-4 align-items-center">
-        <div className="col-12 col-md-6 mb-3 mb-md-0">
+      <div className="foot-inner d-flex align-items-center justify-content-between my-4">
+        <div className="effectFade fadeUp no-div">
           <h2
             className="fw-extrabold letter-space--2 m-0"
             style={{
-              fontSize: "clamp(2rem, 5vw, 3.5rem)",
+              fontSize: "clamp(2rem, 5vw, 3.8rem)",
               fontWeight: 900,
               background: "linear-gradient(135deg, #ffffff 0%, #00de51 100%)",
               WebkitBackgroundClip: "text",
@@ -27,36 +25,9 @@ export function Footer() {
               letterSpacing: "-2px",
             }}
           >
-            {profile.fullName}
+            DHAVAL DEGAMA
           </h2>
-          <p className="text-white-72 mb-1 fw-medium">{profile.duty}</p>
-          <p className="text-white-56 text-body-3 mb-0">📍 {profile.location} ({profile.availability})</p>
         </div>
-        <div className="col-12 col-md-6 text-md-end">
-          <p className="text-white-72 mb-1">
-            <strong>Email:</strong> <a href={`mailto:${profile.email}`} className="text-success text-decoration-none">{profile.email}</a>
-          </p>
-          <p className="text-white-72 mb-2">
-            <strong>Phone:</strong> <a href={`tel:${profile.phone}`} className="text-success text-decoration-none">{profile.phone}</a>
-          </p>
-          <div className="d-flex gap-3 justify-content-md-end">
-            <a href="https://github.com/Dhavaliyo/Dhavaliyo" target="_blank" rel="noopener noreferrer" className="btn btn-sm btn-outline-success rounded-pill px-3">
-              GitHub ↗
-            </a>
-            <a href="https://www.linkedin.com/in/dhaval-degama-%E2%9C%A8-837a32291/" target="_blank" rel="noopener noreferrer" className="btn btn-sm btn-outline-success rounded-pill px-3">
-              LinkedIn ↗
-            </a>
-            <a href="https://www.instagram.com/blogging_with_dhaval/" target="_blank" rel="noopener noreferrer" className="btn btn-sm btn-outline-success rounded-pill px-3">
-              Instagram ↗
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div className="foot-bottom d-flex align-items-center justify-content-between flex-wrap gap-2 pt-3 border-top border-secondary border-opacity-10">
-        <p className="text-nocopy text-black-56 effectFade fadeUp no-div mb-0">
-          © 2026 Dhaval Degama. All rights reserved.
-        </p>
         <a href="#home" className="f-logo effectFade fadeZoom">
           <div className="logo">
             <ImageSwitch
@@ -67,6 +38,23 @@ export function Footer() {
             />
           </div>
         </a>
+      </div>
+      <div className="foot-bottom d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <p className="text-nocopy text-black-56 effectFade fadeUp no-div mb-0">
+          All rights reserved <br />© 2026 Dhaval Degama Portfolio
+        </p>
+        <div className="effectFade fadeUp no-div">
+          <h3
+            className="fw-bold letter-space--2 m-0 opacity-75"
+            style={{
+              fontSize: "clamp(1.5rem, 4vw, 2.5rem)",
+              letterSpacing: "-1px",
+              color: "#ffffff",
+            }}
+          >
+            PORTFOLIO
+          </h3>
+        </div>
       </div>
     </div>
   );
