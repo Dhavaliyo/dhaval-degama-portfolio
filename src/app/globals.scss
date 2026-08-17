@@ -73,7 +73,7 @@ body.dark-v1, body.counter-scroll, body {
 /* Sidebar Card - Original Template Full-Height Card with Dark Gradient */
 .dark-mode .sidebar-user .user-image img,
 .sidebar-user .user-image img {
-  filter: none !important;
+  filter: saturate(0.15) brightness(0.82) contrast(1.15) !important;
   object-fit: cover !important;
   object-position: top center !important;
 }
