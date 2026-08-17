@@ -16,13 +16,8 @@ export function Tech() {
                 {techStack.map((t, i) => (
                     <li key={i} className="wg-tech">
                         <div className="tech-infor effectFade fadeUp no-div">
-                            <div className="tech_image">
-                                <ImageSwitch
-                                    light={t.image.light}
-                                    dark={t.image.dark}
-                                    width={t.image.width}
-                                    height={t.image.height}
-                                />
+                            <div className="tech_image d-flex align-items-center justify-content-center" style={{ fontSize: "20px", background: "rgba(255, 119, 0, 0.12)", border: "1px solid rgba(255, 170, 0, 0.3)", borderRadius: "12px", width: "44px", height: "44px" }}>
+                                <span>{t.icon}</span>
                             </div>
                             <div className="tech_info">
                                 <p className="info__name fw-medium text-black-72">

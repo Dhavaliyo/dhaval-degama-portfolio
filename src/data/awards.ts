@@ -6,9 +6,9 @@ export type Award = {
 };
 
 export const awards: Award[] = [
-  { name: "50+ Websites Customization", publisher: "Full Stack Execution", year: 2025, image: "/assets/images/section/award-1.jpg" },
-  { name: "Google Indexing & Search Console", publisher: "SEO Mastery", year: 2024, image: "/assets/images/section/award-2.jpg" },
-  { name: "AdSense Readiness & Speed Optimization", publisher: "Website Growth", year: 2024, image: "/assets/images/section/award-3.jpg" },
-  { name: "Lead Generation & Conversion Funnels", publisher: "Digital Marketing", year: 2024, image: "/assets/images/section/award-4.jpg" },
-  { name: "AI Avatar & Video Production", publisher: "Creative AI Workflow", year: 2024, image: "/assets/images/section/award-5.jpg" },
+  { name: "Joblaya.in & 50+ Custom Websites", publisher: "Full-Stack Job Updates Platform", year: 2025, image: "/assets/images/section/work-joblaya.png" },
+  { name: "Google Indexing & Search Console", publisher: "Growthnology SEO Engine", year: 2024, image: "/assets/images/section/work-growthnology.png" },
+  { name: "AdSense Readiness & Speed Optimization", publisher: "Mariyanology Growth Portal", year: 2024, image: "/assets/images/section/work-mariyanology.png" },
+  { name: "Lead Generation & Conversion Funnels", publisher: "Dealnology Digital Marketplace", year: 2024, image: "/assets/images/section/work-dealnology.png" },
+  { name: "AI Avatar & Video Production", publisher: "LumaPush Revenue Automation", year: 2024, image: "/assets/images/section/work-lumapush.png" },
 ];
