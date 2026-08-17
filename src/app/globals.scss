@@ -17,12 +17,11 @@
   --dd-bg-surface: rgba(14, 18, 26, 0.75);
   --dd-bg-surface-hover: rgba(22, 28, 40, 0.9);
   --dd-border: rgba(255, 255, 255, 0.08);
-  --dd-border-glow: rgba(255, 119, 0, 0.35);
+  --dd-border-glow: rgba(0, 222, 81, 0.35);
   
-  --dd-orange: #ff6600;
-  --dd-amber: #ffaa00;
+  --dd-green: #00de51;
+  --dd-green-bright: #00ff5d;
   --dd-cyan: #00d2ff;
-  --dd-green: #00e676;
 
   --dd-text-main: #f8fafc;
   --dd-text-sub: #cbd5e1;
@@ -34,9 +33,9 @@ body.dark-v1, body.counter-scroll, body {
   background-color: var(--dd-bg-space) !important;
   color: var(--dd-text-main) !important;
   background-image: 
-    radial-gradient(circle at 15% 10%, rgba(255, 102, 0, 0.07) 0%, transparent 45%),
-    radial-gradient(circle at 85% 60%, rgba(0, 210, 255, 0.05) 0%, transparent 50%),
-    radial-gradient(circle at 50% 90%, rgba(255, 170, 0, 0.06) 0%, transparent 50%);
+    radial-gradient(circle at 15% 10%, rgba(0, 222, 81, 0.07) 0%, transparent 45%),
+    radial-gradient(circle at 85% 60%, rgba(0, 210, 255, 0.04) 0%, transparent 50%),
+    radial-gradient(circle at 50% 90%, rgba(0, 255, 93, 0.05) 0%, transparent 50%);
   background-attachment: fixed;
 }
 
@@ -118,7 +117,7 @@ body.dark-v1, body.counter-scroll, body {
   text-shadow: 0 2px 10px rgba(0,0,0,0.8) !important;
 }
 
-/* Action Buttons - Vibrant Neon Green Theme (Matching Image 2) */
+/* Action Buttons - Vibrant Neon Green Theme */
 .tf-btn-action, .tf-btn {
   background: #00de51 !important;
   border-color: #00de51 !important;
@@ -142,16 +141,16 @@ body.dark-v1, body.counter-scroll, body {
   transform: translateY(-2px);
 }
 
-/* Card Improvements & Glassmorphism */
+/* Card Improvements & Green Accent System */
 .workspace-card {
-  border: 1px solid rgba(255, 170, 0, 0.25) !important;
+  border: 1px solid rgba(0, 222, 81, 0.25) !important;
   border-radius: 20px !important;
   transition: all 0.4s ease !important;
 }
 
 .workspace-card:hover {
-  border-color: var(--dd-amber) !important;
-  box-shadow: 0 0 35px rgba(255, 170, 0, 0.28) !important;
+  border-color: var(--dd-green) !important;
+  box-shadow: 0 0 35px rgba(0, 222, 81, 0.28) !important;
 }
 
 .service-accordion_item {
@@ -165,8 +164,8 @@ body.dark-v1, body.counter-scroll, body {
 }
 
 .service-accordion_item:hover {
-  border-color: rgba(255, 102, 0, 0.35) !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 102, 0, 0.1) !important;
+  border-color: rgba(0, 222, 81, 0.35) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 0 20px rgba(0, 222, 81, 0.1) !important;
 }
 
 .wg-tech {
@@ -178,12 +177,12 @@ body.dark-v1, body.counter-scroll, body {
 }
 
 .wg-tech:hover {
-  border-color: rgba(255, 170, 0, 0.3) !important;
+  border-color: rgba(0, 222, 81, 0.3) !important;
 }
 
 .tech-progress .progress-line {
-  background: linear-gradient(90deg, #ff6600 0%, #ffaa00 100%) !important;
-  box-shadow: 0 0 12px rgba(255, 102, 0, 0.4) !important;
+  background: linear-gradient(90deg, #00de51 0%, #00ff5d 100%) !important;
+  box-shadow: 0 0 12px rgba(0, 222, 81, 0.4) !important;
 }
 
 .form-contact .field-ip input, .form-contact .field-ip textarea {
@@ -195,8 +194,8 @@ body.dark-v1, body.counter-scroll, body {
 }
 
 .form-contact .field-ip input:focus, .form-contact .field-ip textarea:focus {
-  border-color: var(--dd-orange) !important;
-  box-shadow: 0 0 20px rgba(255, 102, 0, 0.25) !important;
+  border-color: var(--dd-green) !important;
+  box-shadow: 0 0 20px rgba(0, 222, 81, 0.25) !important;
   outline: none !important;
 }
 
@@ -208,11 +207,11 @@ body.dark-v1, body.counter-scroll, body {
   background: #07090e;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 102, 0, 0.35);
+  background: rgba(0, 222, 81, 0.35);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 102, 0, 0.7);
+  background: rgba(0, 222, 81, 0.7);
 }
 
 

@@ -32,6 +32,14 @@ export function Contact() {
           </div>
         </a>
 
+        <a href={`tel:${profile.phone}`} className="badge bg-dark bg-opacity-10 border border-secondary border-opacity-20 p-3 text-black-72 text-decoration-none d-flex align-items-center gap-2">
+          <span>📞</span>
+          <div>
+            <span className="d-block text-caption text-black-50">Phone</span>
+            <span className="fw-bold">{profile.phone}</span>
+          </div>
+        </a>
+
         <div className="badge bg-dark bg-opacity-10 border border-secondary border-opacity-20 p-3 text-black-72 d-flex align-items-center gap-2">
           <span>📍</span>
           <div>

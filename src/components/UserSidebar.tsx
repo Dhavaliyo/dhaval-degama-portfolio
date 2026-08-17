@@ -98,9 +98,10 @@ export function UserSidebar({ variant = "v1" }: UserSidebarProps) {
                     <p className="introduce text-white-56 letter-space--05 text-body-3 mb-2">
                         {profile.duty}
                     </p>
-                    <div className="contact-quick-meta mb-2" style={{ fontSize: "13px", opacity: 0.85, color: "#fff" }}>
+                    <div className="contact-quick-meta mb-2" style={{ fontSize: "13px", opacity: 0.9, color: "#fff" }}>
                       <div>📍 {profile.location}</div>
                       <div>✉️ {profile.email}</div>
+                      <div>📞 {profile.phone}</div>
                     </div>
                     <div className="br-line" />
                     <div className="action-group">

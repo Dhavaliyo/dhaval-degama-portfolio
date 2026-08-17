@@ -28,6 +28,12 @@ export function Intro() {
                 I Build Digital <span className="is-bg">Experiences</span> <br />
                 That Look Different, Work Better <span className="type-2 is-bg">& Grow</span>
             </h1>
+            <p className="font-2 text-white-72 fw-medium my-2" style={{ fontSize: "1.1rem" }}>
+                Full Stack Digital Creator • Web Developer • SEO & Growth Specialist
+            </p>
+            <p className="text-white-56 text-body-2 mb-4" style={{ maxWidth: "600px" }}>
+                I build modern digital experiences combining web development, AI-powered creation, WordPress, SEO and digital growth.
+            </p>
             
             <div className="intro-item">
                 <div className="scribble-wrap">
@@ -113,12 +119,13 @@ export function Intro() {
                 </div>
                 <div className="wg-counter">
                     <p className="counter h1 d-flex font-2 letter-space--2">
-                        <span className="number" data-speed="1000" data-to="6">
-                            6
+                        <span className="number" data-speed="1000" data-to="10">
+                            10
                         </span>
+                        +
                     </p>
                     <p className="text text-black-56 text-body-3">
-                        Core Pillars
+                        Core Services
                     </p>
                 </div>
             </div>
