@@ -71,34 +71,20 @@ body.dark-v1, body.counter-scroll, body {
   }
 }
 
-/* User Sidebar Premium Card & Layout Restructure */
+/* Sidebar Card - Full Height Photo with Dark Bottom Gradient (Matching Image 2) */
 .sidebar-user {
-  background: rgba(14, 18, 26, 0.92) !important;
-  backdrop-filter: blur(20px) !important;
-  -webkit-backdrop-filter: blur(20px) !important;
-  border: 1px solid rgba(255, 119, 0, 0.22) !important;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 35px rgba(255, 102, 0, 0.15) !important;
+  box-shadow: 0 0 35px rgba(0, 222, 81, 0.15) !important;
   border-radius: 24px !important;
-  position: relative !important;
   overflow: hidden !important;
-}
-
-.sidebar-user .wrap {
-  display: flex !important;
-  flex-direction: column !important;
 }
 
 .sidebar-user .user-image {
-  position: relative !important;
-  width: 100% !important;
-  height: 290px !important;
-  border-radius: 24px 24px 0 0 !important;
-  overflow: hidden !important;
-}
-
-.sidebar-user .user-image .image {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
   width: 100% !important;
   height: 100% !important;
+  border-radius: inherit !important;
 }
 
 .sidebar-user .user-image img {
@@ -109,94 +95,43 @@ body.dark-v1, body.counter-scroll, body {
 }
 
 .sidebar-user .user-info {
-  position: relative !important;
-  bottom: auto !important;
-  left: auto !important;
-  right: auto !important;
-  top: auto !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
   padding: 24px !important;
-  background: linear-gradient(180deg, rgba(14, 18, 26, 0.95) 0%, rgba(8, 10, 15, 1) 100%) !important;
-  border-radius: 0 0 24px 24px !important;
-  width: 100% !important;
+  background: linear-gradient(to top, rgba(7, 9, 14, 0.96) 0%, rgba(7, 9, 14, 0.85) 60%, rgba(7, 9, 14, 0) 100%) !important;
+  z-index: 2 !important;
 }
 
 .sidebar-user .user-info .greeting {
   font-size: 1.25rem !important;
   font-weight: 700 !important;
   color: #ffffff !important;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.5) !important;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.8) !important;
 }
 
-.sidebar-user .user-info .introduce {
-  color: var(--dd-text-sub) !important;
-}
-
-/* Workflow Pills Styling */
-.workflow-pill {
-  background: rgba(255, 119, 0, 0.12) !important;
-  color: #ffaa00 !important;
-  border: 1px solid rgba(255, 170, 0, 0.35) !important;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.25) !important;
-  white-space: nowrap !important;
-  word-break: normal !important;
-  font-size: 0.85rem !important;
-  transition: all 0.3s ease !important;
-}
-
-.workflow-pill:hover {
-  background: rgba(255, 119, 0, 0.25) !important;
-  border-color: #ff6600 !important;
-  color: #ffffff !important;
-  transform: translateY(-2px);
-}
-
-/* Hero Gradient Text System (Bypassing Green Bubble Template CSS) */
-.hero-gradient {
-  background: linear-gradient(135deg, #ffaa00 0%, #ff5500 50%, #ff0055 100%) !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  border-radius: 0 !important;
-  display: inline !important;
-}
-
-/* Force strip any green bubble background from section-intro title spans */
-.section-intro .intro-title span,
-.dark-mode .section-intro .intro-title span {
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  border-radius: 0 !important;
-}
-
-/* Studio Amber Button Theme */
-.studio-btn, .tf-btn-action, .tf-btn {
-  background: linear-gradient(135deg, #ff6600 0%, #ffaa00 100%) !important;
-  border: 1px solid #ffaa00 !important;
+/* Action Buttons - Vibrant Neon Green Theme (Matching Image 2) */
+.tf-btn-action, .tf-btn {
+  background: #00de51 !important;
+  border-color: #00de51 !important;
   color: #000000 !important;
   font-weight: 700 !important;
   border-radius: 100px !important;
-  box-shadow: 0 0 20px rgba(255, 102, 0, 0.4) !important;
+  box-shadow: 0 0 20px rgba(0, 222, 81, 0.4) !important;
   transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
 
-.studio-btn .text, .tf-btn-action .text, .tf-btn .text {
+.tf-btn-action .text, .tf-btn .text,
+.tf-btn-action .ic-wrap, .tf-btn .ic-wrap {
   color: #000000 !important;
   font-weight: 700 !important;
 }
 
-.studio-btn .ic-wrap, .tf-btn-action .ic-wrap, .tf-btn .ic-wrap {
-  color: #000000 !important;
-}
-
-.studio-btn:hover, .tf-btn-action:hover, .tf-btn:hover {
-  background: linear-gradient(135deg, #ffaa00 0%, #ff5500 100%) !important;
-  box-shadow: 0 0 30px rgba(255, 102, 0, 0.6) !important;
+.tf-btn-action:hover, .tf-btn:hover {
+  background: #00ff5d !important;
+  border-color: #00ff5d !important;
+  box-shadow: 0 0 30px rgba(0, 222, 81, 0.65) !important;
   transform: translateY(-2px);
 }
 

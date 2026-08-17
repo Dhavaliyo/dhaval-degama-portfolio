@@ -24,9 +24,9 @@ export function Intro() {
                 </div>
             </div>
 
-            <h1 className="intro-title letter-space--2">
-                I Build Digital <span className="hero-gradient">Experiences</span> <br />
-                That Look Different, Work Better <span className="hero-gradient">& Grow</span>
+            <h1 className="intro-title letter-space--2 ">
+                I Build Digital <span className="is-bg">Experiences</span> <br />
+                That Look Different, Work Better <span className="type-2 is-bg">& Grow</span>
             </h1>
             
             <div className="intro-item">
