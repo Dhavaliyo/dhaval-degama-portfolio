@@ -10,43 +10,53 @@ export type Work = {
 
 export const works: Work[] = [
   {
-    title: "3D Interactive AI Web Platform",
+    title: "Growthnology — Digital Growth & Brand System",
     description:
-      "Next-generation 3D interactive web ecosystem built with AI vibe coding, real-time animation, custom UI/UX, and growth conversion funnels.",
+      "Independent digital growth agency platform built for scaling businesses through connected digital capabilities, modern UI design, product systems, and high-conversion strategy.",
     year: "2025",
-    role: "Full Stack Digital Creator & AI Specialist",
-    tags: ["3D Web", "AI Vibe Coding", "Custom UI/UX", "Next.js"],
-    image: "/assets/images/section/work-ai-3d.jpg",
+    role: "Full-Stack Developer & Growth System Architect",
+    tags: ["Digital Growth Agency", "Brand Systems", "Next.js UI", "Conversion Engine"],
+    image: "/assets/images/section/work-growthnology.png",
     logo: "/assets/images/logo/logo-2.svg",
   },
   {
-    title: "SEO Search Console & Growth Engine",
+    title: "Dealnology — YouTube & Digital Assets Marketplace",
     description:
-      "Data-backed search engine optimization, Google Search Console indexing, high-ranking content structure, and AdSense readiness.",
+      "Trusted marketplace web application for buying and selling YouTube channels, websites, domain names, and eCommerce stores with secure buyer-seller workflows and custom UI.",
     year: "2024",
-    role: "SEO & Growth Specialist",
-    tags: ["SEO Strategy", "Google Indexing", "Search Console", "Lead Gen"],
-    image: "/assets/images/section/work-seo-growth.jpg",
+    role: "Marketplace Platform Developer",
+    tags: ["Digital Marketplace", "E-Commerce", "YouTube Platforms", "Custom Web App"],
+    image: "/assets/images/section/work-dealnology.png",
     logo: "/assets/images/logo/logo-2.svg",
   },
   {
-    title: "AI Video Production & Avatar Suite",
+    title: "Mariyanology — License & WordPress Growth Hub",
     description:
-      "Short-form video creation, AI video rendering, AI avatar content production, and social media viral reels strategy.",
+      "One-click website launcher and license portal for GeneratePress + GenerateBlocks combo, AdSense approval services, and instant digital theme/plugin delivery.",
     year: "2024",
-    role: "AI Video & Content Strategist",
-    tags: ["AI Video", "AI Avatars", "Reels Production", "Short-Form"],
-    image: "/assets/images/section/work-ai-video.jpg",
+    role: "E-Commerce & License Portal Architect",
+    tags: ["WordPress Hub", "GeneratePress", "AdSense Growth", "License Portal"],
+    image: "/assets/images/section/work-mariyanology.png",
     logo: "/assets/images/logo/logo-2.svg",
   },
   {
-    title: "WordPress Custom High-Speed Platform",
+    title: "Quran Guide — Multi-Lingual Web Platform",
     description:
-      "Custom WordPress development, speed optimization, landing pages, and lead generation funnels for scalable business growth.",
+      "Clean, responsive multi-lingual web application providing all 114 Surahs with Arabic text, Hindi translations, English transliterations, and audio recitations.",
     year: "2024",
-    role: "Web Developer",
-    tags: ["WordPress", "Custom Themes", "Speed Optimization", "AdSense"],
-    image: "/assets/images/section/work-3.jpg",
+    role: "Web Developer & Content Architect",
+    tags: ["Multi-Lingual Web App", "Hindi & Arabic UI", "Audio Player", "Speed Optimized"],
+    image: "/assets/images/section/work-quranguide.png",
+    logo: "/assets/images/logo/logo-2.svg",
+  },
+  {
+    title: "LumaPush — Next-Gen Web Push Platform",
+    description:
+      "Web push notification and drip campaign automation platform designed to turn site visitors into automated recurring revenue with 99.98% delivery rate.",
+    year: "2025",
+    role: "SaaS UI & Conversion Engineer",
+    tags: ["SaaS Platform", "Web Push Automation", "Revenue Engine", "High-Scale UI"],
+    image: "/assets/images/section/work-lumapush.png",
     logo: "/assets/images/logo/logo-2.svg",
   },
 ];

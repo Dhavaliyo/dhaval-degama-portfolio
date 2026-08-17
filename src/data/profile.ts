@@ -3,7 +3,7 @@ export const profile = {
   shortName: "Dhaval",
   duty: "Full Stack Digital Creator • Web Developer • SEO & Growth Specialist",
   experienceYears: "2+",
-  phone: "+91 63534 38364",
+  phone: "Available on Request",
   email: "degamabhaval77@gmail.com",
   location: "India",
   availability: "Available for Remote Work",
@@ -19,7 +19,7 @@ export const profile = {
   rotatingNames: ["Dhaval Degama", "Full Stack Creator", "Web & AI Developer", "SEO Growth Specialist"],
   socials: [
     { icon: "icon-linkin", href: "mailto:degamabhaval77@gmail.com", label: "Email" },
-    { icon: "icon-x", href: "tel:+916353438364", label: "Phone" },
+    { icon: "icon-x", href: "#contact", label: "Contact" },
   ],
 } as const;
 

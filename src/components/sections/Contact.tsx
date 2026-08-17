@@ -24,18 +24,10 @@ export function Contact() {
       </h4>
 
       <div className="contact-details-grid d-flex flex-wrap gap-3 my-4">
-        <a href={`tel:${profile.phone}`} className="badge bg-dark bg-opacity-10 border border-secondary border-opacity-20 p-3 text-black-72 text-decoration-none d-flex align-items-center gap-2">
-          <span>📞</span>
-          <div>
-            <span className="d-block text-caption text-black-50">Direct Phone / WhatsApp</span>
-            <span className="fw-bold">{profile.phone}</span>
-          </div>
-        </a>
-
         <a href={`mailto:${profile.email}`} className="badge bg-dark bg-opacity-10 border border-secondary border-opacity-20 p-3 text-black-72 text-decoration-none d-flex align-items-center gap-2">
           <span>✉️</span>
           <div>
-            <span className="d-block text-caption text-black-50">Email Address</span>
+            <span className="d-block text-caption text-black-50">Direct Email</span>
             <span className="fw-bold">{profile.email}</span>
           </div>
         </a>
